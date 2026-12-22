@@ -1,0 +1,24 @@
+--cpu Cortex-M3
+"can_key\startup_stm32f103xb.o"
+"can_key\main.o"
+"can_key\gpio.o"
+"can_key\can.o"
+"can_key\stm32f1xx_it.o"
+"can_key\stm32f1xx_hal_msp.o"
+"can_key\stm32f1xx_hal_gpio_ex.o"
+"can_key\stm32f1xx_hal_can.o"
+"can_key\stm32f1xx_hal.o"
+"can_key\stm32f1xx_hal_rcc.o"
+"can_key\stm32f1xx_hal_rcc_ex.o"
+"can_key\stm32f1xx_hal_gpio.o"
+"can_key\stm32f1xx_hal_dma.o"
+"can_key\stm32f1xx_hal_cortex.o"
+"can_key\stm32f1xx_hal_pwr.o"
+"can_key\stm32f1xx_hal_flash.o"
+"can_key\stm32f1xx_hal_flash_ex.o"
+"can_key\stm32f1xx_hal_exti.o"
+"can_key\system_stm32f1xx.o"
+--strict --scatter "can_key\can_key.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "can_key.map" -o can_key\can_key.axf
